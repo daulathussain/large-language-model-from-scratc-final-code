@@ -2,7 +2,7 @@
 
 ![alt text](https://www.daulathussain.com/wp-content/uploads/2026/12/Create-Your-Own-Large-Language-Model-LLM-from-scratch-4.3M-Parameter-GPT-AI-Function-Calling.jpg)
 
-- [Final Source Code]()
+- [Final Source Code](https://www.theblockchaincoders.com/sourceCode/create-your-own-large-language-model-(llm)-from-scratch)
 
 #### Setup Video
 
